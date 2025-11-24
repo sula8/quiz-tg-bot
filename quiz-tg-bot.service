@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram Quiz Funnel Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/quiz-tg-bot
+Environment="PATH=/opt/quiz-tg-bot/.venv/bin"
+ExecStart=/opt/quiz-tg-bot/.venv/bin/python3 -m quiz_bot.main
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -41,3 +41,4 @@ htmlcov/
 # Temp
 /tmp/
 *.tmp
+deploy.sh
